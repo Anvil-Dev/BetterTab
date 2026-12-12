@@ -9,7 +9,7 @@
     "ServerChunkCacheMixin"
   ],
   "client": [
-    "GuiMixin"
+    "PlayerTabOverlayMixin"
   ],
   "injectors": {
     "defaultRequire": 1
