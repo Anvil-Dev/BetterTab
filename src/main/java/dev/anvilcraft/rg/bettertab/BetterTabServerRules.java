@@ -21,6 +21,41 @@ public class BetterTabServerRules {
     public static boolean showMobcaps = false;
 
     @Rule(
+        allowed = {"true", "false"},
+        categories = BetterTab.MODID,
+        validator = RGValidator.BooleanValidator.class
+    )
+    public static boolean showLocalMobcaps = false;
+
+    @Rule(
+        allowed = {"true", "false"},
+        categories = BetterTab.MODID,
+        validator = RGValidator.BooleanValidator.class
+    )
+    public static boolean mobcapsDisplayIgnoreMisc = true;
+
+    @Rule(
+        allowed = {"true", "false"},
+        categories = BetterTab.MODID,
+        validator = RGValidator.BooleanValidator.class
+    )
+    public static boolean showMemory = false;
+
+    @Rule(
+        allowed = {"true", "false"},
+        categories = BetterTab.MODID,
+        validator = RGValidator.BooleanValidator.class
+    )
+    public static boolean showPackets = false;
+
+    @Rule(
+        categories = BetterTab.MODID,
+        min = "1",
+        max = "1200"
+    )
+    public static int hudLoggerUpdateInterval = 20;
+
+    @Rule(
         allowed = {"none", "custom"},
         categories = BetterTab.MODID,
         validator = RGValidator.StringValidator.class

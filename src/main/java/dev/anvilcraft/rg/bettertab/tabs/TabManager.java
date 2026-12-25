@@ -17,6 +17,9 @@ public class TabManager {
     static {
         TABS.put(() -> BetterTabServerRules.showTps, new TpsTab());
         TABS.put(() -> BetterTabServerRules.showMobcaps, new MobcapsTab());
+        TABS.put(() -> BetterTabServerRules.showLocalMobcaps, new LocalMobcapsTab());
+        TABS.put(() -> BetterTabServerRules.showMemory, new MemoryTab());
+        TABS.put(() -> BetterTabServerRules.showPackets, new PacketsTab());
         TABS.put(
             () -> !BetterTabServerRules.customTabLine.equals("none"),
             (s, p) -> Component.literal(BetterTabServerRules.customTabLine.replace("&&", "§"))

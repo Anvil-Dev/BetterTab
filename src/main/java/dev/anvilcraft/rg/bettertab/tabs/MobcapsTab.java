@@ -37,6 +37,9 @@ public class MobcapsTab implements Tab {
         MutableComponent literal = Component.literal("");
         int length = 0;
         for (MobCategory category : cachedMobCategories()) {
+            if (category == MobCategory.MISC && dev.anvilcraft.rg.bettertab.BetterTabServerRules.mobcapsDisplayIgnoreMisc) {
+                continue;
+            }
             int cur = dimCounts.getOrDefault(category, -1);
             int max = (int) (chunkCount * ((double) category.getMaxInstancesPerChunk() / MAGIC_NUMBER));
             ChatFormatting color = Tab.heatmapColor(cur, max);

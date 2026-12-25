@@ -1,12 +1,30 @@
 {
   "rolling_gate.category.bettertab": "更好的Tab",
   "tab.bettertab.tps": "TPS: %s    MSPT: %s",
+  "tab.bettertab.local_mobcaps": "局部刷怪:",
+  "tab.bettertab.memory": "内存: %s / %s",
+  "tab.bettertab.packets": "网络包 C2S: %s S2C: %s",
 
   "bettertab.rolling_gate.rule.show_tps": "显示 TPS",
   "bettertab.rolling_gate.rule.show_tps.desc": "在 Tab 上显示 TPS 与 MSPT",
 
   "bettertab.rolling_gate.rule.show_mobcaps": "显示 Mobcaps",
   "bettertab.rolling_gate.rule.show_mobcaps.desc": "在 Tab 上显示 Mobcaps",
+
+  "bettertab.rolling_gate.rule.show_local_mobcaps": "显示局部 Mobcaps",
+  "bettertab.rolling_gate.rule.show_local_mobcaps.desc": "在 Tab 上显示玩家周围 128 格内的局部刷怪上限统计",
+
+  "bettertab.rolling_gate.rule.mobcaps_display_ignore_misc": "Mobcaps 隐藏杂项类别",
+  "bettertab.rolling_gate.rule.mobcaps_display_ignore_misc.desc": "在 Tab 的刷怪上限显示中隐藏 MISC（杂项）类别",
+
+  "bettertab.rolling_gate.rule.show_memory": "显示内存占用",
+  "bettertab.rolling_gate.rule.show_memory.desc": "在 Tab 上显示 JVM 堆已用与最大内存",
+
+  "bettertab.rolling_gate.rule.show_packets": "显示数据包速率",
+  "bettertab.rolling_gate.rule.show_packets.desc": "在 Tab 上显示每秒 C2S 与 S2C 网络数据包速率",
+
+  "bettertab.rolling_gate.rule.hud_logger_update_interval": "HUD 日志更新间隔",
+  "bettertab.rolling_gate.rule.hud_logger_update_interval.desc": "Tab 列表 HUD 信息的刷新间隔（单位：游戏刻）",
 
   "bettertab.rolling_gate.rule.custom_tab_line": "自定义 Tab 行",
   "bettertab.rolling_gate.rule.custom_tab_line.desc": "在 Tab 上显示自定义的行，可以使用&&输入样式代码"

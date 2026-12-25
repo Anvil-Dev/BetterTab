@@ -1,12 +1,30 @@
 {
   "rolling_gate.category.bettertab": "BETTER TAB",
   "tab.bettertab.tps": "TPS: %s MSPT: %s",
+  "tab.bettertab.local_mobcaps": "Local:",
+  "tab.bettertab.memory": "MEM: %s / %s",
+  "tab.bettertab.packets": "PKT C2S: %s S2C: %s",
 
   "bettertab.rolling_gate.rule.show_tps": "Show TPS",
   "bettertab.rolling_gate.rule.show_tps.desc": "Show TPS and MSPT on Tab",
 
   "bettertab.rolling_gate.rule.show_mobcaps": "Show Mobcaps",
   "bettertab.rolling_gate.rule.show_mobcaps.desc": "Show Mobcaps on Tab",
+
+  "bettertab.rolling_gate.rule.show_local_mobcaps": "Show Local Mobcaps",
+  "bettertab.rolling_gate.rule.show_local_mobcaps.desc": "Show per-player 128-block radius local mobcaps on Tab",
+
+  "bettertab.rolling_gate.rule.mobcaps_display_ignore_misc": "Mobcaps Display Ignore Misc",
+  "bettertab.rolling_gate.rule.mobcaps_display_ignore_misc.desc": "Hide the MISC mob category from mobcaps displays on Tab",
+
+  "bettertab.rolling_gate.rule.show_memory": "Show Memory",
+  "bettertab.rolling_gate.rule.show_memory.desc": "Show JVM heap used and max memory on Tab",
+
+  "bettertab.rolling_gate.rule.show_packets": "Show Packets",
+  "bettertab.rolling_gate.rule.show_packets.desc": "Show C2S and S2C packet rates per second on Tab",
+
+  "bettertab.rolling_gate.rule.hud_logger_update_interval": "HUD Logger Update Interval",
+  "bettertab.rolling_gate.rule.hud_logger_update_interval.desc": "Update interval in server ticks for Tab HUD logger lines",
 
   "bettertab.rolling_gate.rule.custom_tab_line": "Custom Tab Line",
   "bettertab.rolling_gate.rule.custom_tab_line.desc": "Show Custom Tab Line on Tab, can enter a style code using &&"

@@ -22,8 +22,11 @@ public class BetterTab {
     }
 
     @SubscribeEvent
-    public static void onServerTick(ServerTickEvent.@NotNull Pre event) {
+    public static void onServerTick(ServerTickEvent.@NotNull Post event) {
         MinecraftServer server = event.getServer();
-        TabManager.sendToPlayer(server);
+        int interval = Math.max(1, BetterTabServerRules.hudLoggerUpdateInterval);
+        if (server.getTickCount() % interval == 0) {
+            TabManager.sendToPlayer(server);
+        }
     }
 }
