@@ -1,5 +1,4 @@
 dependencies {
     // Rolling Gate
     implementation "dev.anvilcraft.rg:RollingGate:${rolling_gate_version}"
-    implementation "dev.anvilcraft.lib:anvillib-neoforge-26.4:${anvillib_version}"
 }

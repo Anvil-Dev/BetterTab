@@ -13,9 +13,15 @@ public class TpsTab implements Tab {
     public @NotNull Component getMsg(@NotNull MinecraftServer server, @NotNull ServerPlayer player) {
         double MSPT = ((double) server.getAverageTickTimeNanos()) / TimeUtil.NANOSECONDS_PER_MILLISECOND;
         ServerTickRateManager trm = server.tickRateManager();
-        double TPS = 1000.0D / Math.max(trm.isSprinting() ? 0.0 : trm.millisecondsPerTick(), MSPT);
-        if (trm.isFrozen()) TPS = 0.0D;
-        ChatFormatting tpsColor = Tab.heatmapColor(MSPT, trm.millisecondsPerTick());
+        double targetMspt = trm.millisecondsPerTick();
+        double TPS;
+        if (trm.isFrozen()) {
+            TPS = 0.0D;
+        } else {
+            double denom = Math.max(trm.isSprinting() ? 0.0D : targetMspt, MSPT);
+            TPS = denom > 0.0D ? (1000.0D / denom) : (targetMspt > 0.0D ? (1000.0D / targetMspt) : 20.0D);
+        }
+        ChatFormatting tpsColor = Tab.heatmapColor(MSPT, targetMspt);
         return TranslationUtil.trans(
                 "tab.bettertab.tps",
                 Component.literal("%.1f".formatted(TPS)).withStyle(tpsColor),

@@ -53,7 +53,7 @@ public class BetterTabServerRules {
         min = "1",
         max = "1200"
     )
-    public static int hudLoggerUpdateInterval = 20;
+    public static int betterTabUpdateInterval = 20;
 
     @Rule(
         allowed = {"none", "custom"},

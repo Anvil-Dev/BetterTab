@@ -9,10 +9,14 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Supplier;
 
 public class TabManager {
     public static final Map<Supplier<Boolean>, Tab> TABS = new LinkedHashMap<>();
+    private static final Set<UUID> SHOWN_PLAYERS = ConcurrentHashMap.newKeySet();
 
     static {
         TABS.put(() -> BetterTabServerRules.showTps, new TpsTab());
@@ -45,8 +49,26 @@ public class TabManager {
     }
 
     public static void sendToPlayer(@NotNull MinecraftServer server) {
-        server.getPlayerList()
-            .getPlayers()
-            .forEach(player -> player.setTabListFooter(TabManager.getTabs(server, player)));
+        if (shouldShow()) {
+            for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+                player.setTabListFooter(TabManager.getTabs(server, player));
+                SHOWN_PLAYERS.add(player.getUUID());
+            }
+        } else if (!SHOWN_PLAYERS.isEmpty()) {
+            for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+                if (SHOWN_PLAYERS.remove(player.getUUID())) {
+                    player.setTabListFooter(Component.empty());
+                }
+            }
+            SHOWN_PLAYERS.clear();
+        }
+    }
+
+    public static void onPlayerLoggedOut(@NotNull UUID playerId) {
+        SHOWN_PLAYERS.remove(playerId);
+    }
+
+    public static void clearState() {
+        SHOWN_PLAYERS.clear();
     }
 }

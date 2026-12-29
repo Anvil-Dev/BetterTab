@@ -23,8 +23,8 @@
   "bettertab.rolling_gate.rule.show_packets": "显示数据包速率",
   "bettertab.rolling_gate.rule.show_packets.desc": "在 Tab 上显示每秒 C2S 与 S2C 网络数据包速率",
 
-  "bettertab.rolling_gate.rule.hud_logger_update_interval": "HUD 日志更新间隔",
-  "bettertab.rolling_gate.rule.hud_logger_update_interval.desc": "Tab 列表 HUD 信息的刷新间隔（单位：游戏刻）",
+  "bettertab.rolling_gate.rule.better_tab_update_interval": "BetterTab 更新间隔",
+  "bettertab.rolling_gate.rule.better_tab_update_interval.desc": "Tab 列表 HUD 信息的刷新间隔（单位：游戏刻）",
 
   "bettertab.rolling_gate.rule.custom_tab_line": "自定义 Tab 行",
   "bettertab.rolling_gate.rule.custom_tab_line.desc": "在 Tab 上显示自定义的行，可以使用&&输入样式代码"

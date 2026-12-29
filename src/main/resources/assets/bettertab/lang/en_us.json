@@ -23,8 +23,8 @@
   "bettertab.rolling_gate.rule.show_packets": "Show Packets",
   "bettertab.rolling_gate.rule.show_packets.desc": "Show C2S and S2C packet rates per second on Tab",
 
-  "bettertab.rolling_gate.rule.hud_logger_update_interval": "HUD Logger Update Interval",
-  "bettertab.rolling_gate.rule.hud_logger_update_interval.desc": "Update interval in server ticks for Tab HUD logger lines",
+  "bettertab.rolling_gate.rule.better_tab_update_interval": "BetterTab Update Interval",
+  "bettertab.rolling_gate.rule.better_tab_update_interval.desc": "Update interval in server ticks for Tab HUD logger lines",
 
   "bettertab.rolling_gate.rule.custom_tab_line": "Custom Tab Line",
   "bettertab.rolling_gate.rule.custom_tab_line.desc": "Show Custom Tab Line on Tab, can enter a style code using &&"

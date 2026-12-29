@@ -34,7 +34,7 @@ public class LocalMobcapsTab implements Tab {
         }
 
         AABB box = player.getBoundingBox().inflate(LOCAL_RADIUS);
-        for (Entity entity : level.getEntities(player, box, e -> e instanceof Mob && e.isAlive())) {
+        for (Entity entity : level.getEntities(player, box, e -> e instanceof Mob mob && mob.isAlive() && !mob.isPersistenceRequired() && !mob.requiresCustomPersistence())) {
             if (entity.distanceToSqr(player) > LOCAL_RADIUS_SQ) {
                 continue;
             }

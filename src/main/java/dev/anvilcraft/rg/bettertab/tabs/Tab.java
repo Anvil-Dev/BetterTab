@@ -26,9 +26,12 @@ public interface Tab {
             case MONSTER -> ChatFormatting.DARK_RED;
             case CREATURE -> ChatFormatting.DARK_GREEN;
             case AMBIENT -> ChatFormatting.DARK_GRAY;
+            case AXOLOTLS -> ChatFormatting.LIGHT_PURPLE;
+            case UNDERGROUND_WATER_CREATURE -> ChatFormatting.BLUE;
             case WATER_CREATURE -> ChatFormatting.DARK_BLUE;
             case WATER_AMBIENT -> ChatFormatting.DARK_AQUA;
-            default -> ChatFormatting.WHITE; // missing MISC and UNDERGROUND_WATER_CREATURE
+            case MISC -> ChatFormatting.GRAY;
+            default -> ChatFormatting.WHITE;
         };
     }
 }
