@@ -44,7 +44,7 @@ public class MobcapsTab implements Tab {
             int max = (int) (chunkCount * ((double) category.getMaxInstancesPerChunk() / MAGIC_NUMBER));
             ChatFormatting color = Tab.heatmapColor(cur, max);
             ChatFormatting mobColor = Tab.creatureTypeColor(category);
-            if (length != 0) literal.append(Component.literal(",").withStyle(ChatFormatting.GRAY));
+            if (length != 0) literal.append(Component.literal(", ").withStyle(ChatFormatting.GRAY));
             literal.append(Component.literal(String.valueOf(cur)).withStyle(color))
                 .append(Component.literal("/").withStyle(ChatFormatting.GRAY))
                 .append(Component.literal(String.valueOf(max)).withStyle(mobColor));

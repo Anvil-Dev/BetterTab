@@ -55,7 +55,7 @@ public class LocalMobcapsTab implements Tab {
             ChatFormatting color = Tab.heatmapColor(cur, Math.max(1, max));
             ChatFormatting mobColor = Tab.creatureTypeColor(category);
             if (length != 0) {
-                literal.append(Component.literal(",").withStyle(ChatFormatting.GRAY));
+                literal.append(Component.literal(", ").withStyle(ChatFormatting.GRAY));
             }
             literal.append(Component.literal(String.valueOf(cur)).withStyle(color))
                 .append(Component.literal("/").withStyle(ChatFormatting.GRAY))
